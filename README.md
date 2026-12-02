@@ -18,6 +18,16 @@ The parser accepts common Zoom-style lines:
 00:00:25 Alice: Goodbye
 ```
 
+Example output for that transcript:
+
+```text
+/path/to/transcript.txt
+Speaker    Time speaking    Fraction of meeting    Number of speakers
+Bob        00:00:15.000    60.00%                 2
+Alice      00:00:10.000    40.00%                 2
+Total meeting time    00:00:25.000
+```
+
 It also accepts Zoom closed-caption exports where the speaker and timestamp are on one line and the spoken text follows:
 
 ```text
